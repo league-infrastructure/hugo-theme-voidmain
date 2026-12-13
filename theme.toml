@@ -3,7 +3,7 @@ license = "MIT"
 licenselink = "https://github.com/league-infrastructure/curriculum-hugo-theme/blob/main/LICENSE"
 description = "Hugo theme for League of Amazing Programmers curricula"
 homepage = "https://github.com/league-infrastructure/curriculum-hugo-theme"
-min_version = "0.120.0"
+min_version = "0.158.0"
 version = "0.20260320.2"
 
 [author]
